@@ -1,5 +1,5 @@
 # Hello World Code
-I cast message
-verbal_component * Hello World *
-I cast fireball
+I cast message\n
+verbal_component * Hello World *\n
+I cast fireball\n
 
