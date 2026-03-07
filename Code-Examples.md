@@ -9,7 +9,7 @@ I cast message
 verbal_component strength  
 I cast fireball  
 
-# Bag-Of_Holding (Arrays)
+# Bag-Of-Holding (Arrays)
 wisdom roll d4  
 bag-of-holding bag1  
 I put wisdom in bag1  
