@@ -24,9 +24,9 @@ I cast fireball
 
 
 # Loop Example
-bag-of-holding bag1  
-duration d10 ~  
-strength roll d20  
+bag-of-holding bag1
+duration d10 ~
+strength roll d20
 I put strength in bag1  
 ~  
 show items in bag1  
