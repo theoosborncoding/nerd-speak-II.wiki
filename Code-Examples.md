@@ -32,3 +32,11 @@ I put strength in bag1
 show items in bag1  
 I cast fireball  
 
+# DC If Statements
+I prepare an action d4 DC d4 <  
+I cast message  
+verbal_component * hi *   
+>  
+I cast fireball  
+
+
