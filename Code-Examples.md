@@ -36,7 +36,7 @@ I cast fireball
 I prepare an action d4 DC d4 <  
 I cast message  
 verbal_component * hi *   
->  
+\>  
 I cast fireball  
 
 
