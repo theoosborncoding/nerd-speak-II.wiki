@@ -14,4 +14,4 @@ Finding something to tokenize String variables as was quite a bit harder than In
 
 For ArrayLists, coming up with the idea was harder, but once I landed on it, bag of holdings fit perfectly for the data structure. In DnD, a bag of holding is a bag that has a near infinite capacity in which you can store any possessions. Whether it be gold, weapons, valuables, or in some cases jellybeans, anything can be put in a bag of holding and then later removed for use. The main adjustment that I made to ArrayLists in order to fit the idea of a bag of holding, was getting rid of type specification. Instead of initializing an array with what type is stored inside, you can mix and match whatever types you desire into one ArrayList. This helps convey the idea that a bag of holding can store anything and everything.
 
-
+The last variable type that I had to tokenize was boolean variables. This one was tough and I spent a long time scrolling through DnD spell lists and info in order to find the most appropriate naming. I ended up using the spell On/Off. 
