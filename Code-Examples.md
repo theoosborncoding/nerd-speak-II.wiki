@@ -39,4 +39,38 @@ verbal_component * hi *
 \>  
 I cast fireball  
 
+# Subtraction
+strength roll d20  
+I cast message  
+material_component strength  
+strength silvery-barbs d20  
+I cast message  
+material_component strength  
+I cast fireball  
 
+# Addition
+strength roll d20  
+I cast message  
+material_component strength  
+strength bless d20  
+I cast message  
+material_component strength  
+I cast fireball  
+
+# Multiplication
+strength roll d20  
+I cast message  
+material_component strength  
+strength mirror-image d20  
+I cast message  
+material_component strength  
+I cast fireball  
+
+# Division
+strength roll d20  
+I cast message  
+material_component strength  
+strength decompose d20  
+I cast message  
+material_component strength  
+I cast fireball  
